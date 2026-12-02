@@ -89,12 +89,12 @@ I'm a final-year **Computer Science and Engineering** student who enjoys turning
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevHrushi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=DevHrushi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
   <img height="165" src="https://streak-stats.demolab.com?user=DevHrushi&hide_border=true&theme=transparent" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevHrushi&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevHrushi&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">
 </p>
 
 ---
