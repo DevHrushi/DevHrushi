@@ -1,18 +1,111 @@
-# 💫 About Me:
-👋 Hi! I'm Hrushikesh Parida, a final-year Computer Science Engineering student and aspiring Data Scientist with a strong passion for Artificial Intelligence, Machine Learning, and Data Analytics.<br><br>I enjoy building intelligent, data-driven solutions and exploring emerging AI technologies. My projects include an **AI-Driven University Intelligence & Decision Support System**, a **Multi-Agent AI Study Planner using LLMs**, a **Google Stock Price Prediction Model using ARIMA**, and a **Malaria Data Analysis Dashboard using Power BI**.<br><br>💻 **Technologies & Tools:** Python, SQL, Java, Scikit-learn, TensorFlow, Keras, Random Forest, SHAP, Ollama, LangChain, FastAPI, React, Node.js, MongoDB, MySQL, Power BI, Tableau, Pandas, NumPy, Matplotlib, Docker, Git, and GitHub.<br><br>🚀 Passionate about solving real-world problems through AI/ML, predictive modeling, data visualization, and intelligent automation. Always learning, experimenting, and building impactful solutions!
+<!--
+  GitHub Profile README
+  Owner: Hrushikesh Parida (@DevHrushi)
+-->
 
+<h1 align="center">Hi, I'm Hrushikesh Parida 👋</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hrushikesh-parida-9bb825291) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hrushikeshparida8@gmail.com) 
+<h3 align="center">Aspiring AI/ML Engineer | Data Science Enthusiast</h3>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=DevHrushi&theme=gotham&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=DevHrushi&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=DevHrushi&theme=gotham&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  I build practical solutions with Machine Learning, Generative AI, and data analytics.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hrushikesh-parida-9bb825291/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:hrushikeshparida8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/DevHrushi">
+    <img src="https://img.shields.io/badge/GitHub-DevHrushi-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=DevHrushi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm **Hrushikesh Parida**, a final-year Computer Science and Engineering student interested in building intelligent, data-driven applications.
+
+- 🤖 Focused on **Artificial Intelligence, Machine Learning, and Data Science**.
+- 🧠 Exploring **Generative AI, Large Language Models, and Agentic AI**.
+- 📊 Interested in predictive modelling, data analysis, and visualization.
+- 🛠️ Enjoy developing end-to-end projects that connect machine learning with practical applications.
+- 🌱 Continuously learning, experimenting, and improving through hands-on projects.
+
+## 🚀 Selected Projects
+
+### AI & Machine Learning
+- **AI-Powered Student Success and Academic Decision Support System** — a university-focused project combining machine learning, Explainable AI, and agentic AI.
+- **Multi-Agent AI Study Planner** — an LLM-based study planning application built around specialized AI agents.
+- **Google Stock Price Prediction** — time-series forecasting experimentation using ARIMA.
+- **Crop Disease Classification** — plant disease image classification using MobileNetV2.
+
+### Data Analytics
+- **Malaria Data Analysis Dashboard** — a Power BI dashboard exploring malaria data across regions, years, age groups, and demographics.
+- **Olympic Athlete Data Analysis Dashboard** — a Power BI project exploring Olympic athlete data.
+
+## 🧰 Technical Skills
+
+**Languages**
+<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+**Machine Learning & Data Science**
+<br>
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white)
+
+**Generative AI & Backend**
+<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat&logo=ollama&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+
+**Databases, Analytics & Tools**
+<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## 📈 GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevHrushi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Hrushikesh's GitHub statistics">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=DevHrushi&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevHrushi&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages">
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people working in AI, Machine Learning, and Data Science.
+
+- **LinkedIn:** [linkedin.com/in/hrushikesh-parida-9bb825291](https://www.linkedin.com/in/hrushikesh-parida-9bb825291/)
+- **Email:** [hrushikeshparida8@gmail.com](mailto:hrushikeshparida8@gmail.com)
+- **GitHub:** [github.com/DevHrushi](https://github.com/DevHrushi)
+
+<p align="center">
+  <i>Building, learning, and turning ideas into practical solutions.</i>
+</p>
