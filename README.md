@@ -3,72 +3,73 @@
   Owner: Hrushikesh Parida (@DevHrushi)
 -->
 
-<h1 align="center">Hi, I'm Hrushikesh Parida 👋</h1>
+<p align="center">
+  <img src="banner.png" alt="Hrushikesh Parida — AI, Machine Learning and Data Science" width="100%">
+</p>
 
-<h3 align="center">Aspiring AI/ML Engineer | Data Science Enthusiast</h3>
+<h1 align="center">Hi, I'm Hrushikesh Parida 👋</h1>
+<h3 align="center">Aspiring Data Scientist | AI/ML Developer</h3>
 
 <p align="center">
-  I build practical solutions with Machine Learning, Generative AI, and data analytics.
+  I build practical, data-driven solutions with Machine Learning, Generative AI, and analytics.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hrushikesh-parida-9bb825291/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:hrushikeshparida8@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/DevHrushi">
-    <img src="https://img.shields.io/badge/GitHub-DevHrushi-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <a href="https://www.linkedin.com/in/hrushikesh-parida-9bb825291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:hrushikeshparida8@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/DevHrushi"><img src="https://img.shields.io/badge/GitHub-DevHrushi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Hrushikesh Parida**, a final-year Computer Science and Engineering student interested in building intelligent, data-driven applications.
+I'm a final-year **Computer Science and Engineering** student who enjoys turning ideas and data into useful software and intelligent applications.
 
-- 🤖 Focused on **Artificial Intelligence, Machine Learning, and Data Science**.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, and Data Science**.
 - 🧠 Exploring **Generative AI, Large Language Models, and Agentic AI**.
-- 📊 Interested in predictive modelling, data analysis, and visualization.
-- 🛠️ Enjoy developing end-to-end projects that connect machine learning with practical applications.
-- 🌱 Continuously learning, experimenting, and improving through hands-on projects.
+- 📊 Enjoy working with predictive modelling, data analysis, and visualization.
+- 🛠️ Build hands-on projects spanning AI applications, machine learning, and business intelligence.
+- 🌱 Always learning, experimenting, and strengthening my development skills.
 
-## 🚀 Selected Projects
+## 🚀 Featured Projects
 
-### AI & Machine Learning
-- **AI-Powered Student Success and Academic Decision Support System** — a university-focused project combining machine learning, Explainable AI, and agentic AI.
-- **Multi-Agent AI Study Planner** — an LLM-based study planning application built around specialized AI agents.
-- **Google Stock Price Prediction** — time-series forecasting experimentation using ARIMA.
-- **Crop Disease Classification** — plant disease image classification using MobileNetV2.
+### Artificial Intelligence & Machine Learning
 
-### Data Analytics
-- **Malaria Data Analysis Dashboard** — a Power BI dashboard exploring malaria data across regions, years, age groups, and demographics.
-- **Olympic Athlete Data Analysis Dashboard** — a Power BI project exploring Olympic athlete data.
+| Project | Description | Repository |
+|---|---|---|
+| **Multi-Agent AI Study Planner** | Academic planning and research assistant combining a custom local LLM with specialized AI agents. | [View project](https://github.com/DevHrushi/LLM-Study-Planner) |
+| **AI-Powered Student Success & Academic Decision Support System** | University-focused system using machine learning and Explainable AI to support early academic risk identification and decision-making. | [AI projects](https://github.com/DevHrushi/Artificial-Intelligence-Project) |
+| **Machine Learning Projects** | Practical machine learning experiments and predictive modelling work. | [View repository](https://github.com/DevHrushi/Machine-Learning-Projects) |
+
+### Data Analytics & Visualization
+
+| Project | Description | Repository |
+|---|---|---|
+| **Malaria Data Analysis Dashboard** | Power BI analysis of malaria deaths by region, year, age group, and demographics. | [View dashboard projects](https://github.com/DevHrushi/Power-BI-Projects) |
+| **Olympic Athlete Data Analysis Dashboard** | Power BI dashboard exploring Olympic medal distribution across countries and sporting disciplines. | [View dashboard projects](https://github.com/DevHrushi/Power-BI-Projects) |
+| **Google Stock Price Prediction** | Time-series forecasting experiment using ARIMA. | [Python projects](https://github.com/DevHrushi/Python-Projects) |
 
 ## 🧰 Technical Skills
 
-**Languages**
-<br>
+**Programming Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Machine Learning & Data Science**
-<br>
+
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-Explainable_AI-6A5ACD?style=flat)
 
-**Generative AI & Backend**
-<br>
+**Generative AI & Backend Development**
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat&logo=ollama&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
@@ -76,20 +77,20 @@ I'm **Hrushikesh Parida**, a final-year Computer Science and Engineering student
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
 **Databases, Analytics & Tools**
-<br>
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-## 📈 GitHub Overview
+## 📊 GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevHrushi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Hrushikesh's GitHub statistics">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=DevHrushi&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevHrushi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics">
+  <img height="165" src="https://streak-stats.demolab.com?user=DevHrushi&hide_border=true&theme=transparent" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
@@ -100,11 +101,11 @@ I'm **Hrushikesh Parida**, a final-year Computer Science and Engineering student
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with people working in AI, Machine Learning, and Data Science.
+I'm happy to connect with developers, students, and professionals interested in AI, Machine Learning, and Data Science.
 
-- **LinkedIn:** [linkedin.com/in/hrushikesh-parida-9bb825291](https://www.linkedin.com/in/hrushikesh-parida-9bb825291/)
+- **LinkedIn:** [Hrushikesh Parida](https://www.linkedin.com/in/hrushikesh-parida-9bb825291/)
 - **Email:** [hrushikeshparida8@gmail.com](mailto:hrushikeshparida8@gmail.com)
-- **GitHub:** [github.com/DevHrushi](https://github.com/DevHrushi)
+- **GitHub:** [@DevHrushi](https://github.com/DevHrushi)
 
 <p align="center">
   <i>Building, learning, and turning ideas into practical solutions.</i>
