@@ -1,23 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+<title id="title">Hrushikesh Parida — AI, Machine Learning and Data Science</title>
+<desc id="desc">A professional dark navy technology banner with a glowing neural network, data visualization elements and labels for AI, machine learning, agentic AI and analytics.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b16"/><stop offset="0.55" stop-color="#08182b"/><stop offset="1" stop-color="#03121d"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#0879d8" stop-opacity=".28"/><stop offset="1" stop-color="#0879d8" stop-opacity="0"/></radialGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1766d1" stop-opacity=".15"/><stop offset=".55" stop-color="#16c8e8" stop-opacity=".8"/><stop offset="1" stop-color="#1766d1" stop-opacity=".2"/></linearGradient>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070D19"/>
+    <stop offset=".52" stop-color="#0A1930"/>
+    <stop offset="1" stop-color="#06111F"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#3987FF"/>
+    <stop offset="1" stop-color="#36D6E7"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#122B49" stop-opacity=".92"/>
+    <stop offset="1" stop-color="#0B1B30" stop-opacity=".72"/>
+  </linearGradient>
+  <radialGradient id="blueGlow">
+    <stop offset="0" stop-color="#147DEB" stop-opacity=".3"/>
+    <stop offset="1" stop-color="#147DEB" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cyanGlow">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity=".2"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
 </defs>
-<rect width="1600" height="420" fill="url(#bg)"/>
-<circle cx="150" cy="380" r="390" fill="url(#glow)"/><circle cx="1460" cy="40" r="420" fill="url(#glow)"/>
-<g fill="none" stroke="url(#line)" stroke-width="1.4">
-<path d="M0 280 100 205 210 240 320 120 430 160 540 55 660 110"/>
-<path d="M0 330 100 205 210 350 320 250 430 160 540 255 660 110"/>
-<path d="M950 330 1080 260 1190 310 1300 190 1410 235 1510 105 1600 145"/>
-<path d="M950 330 1080 140 1190 310 1300 190 1410 70 1510 105 1600 15"/>
-<path d="M100 205 210 240 320 250 430 330 540 255 660 310"/>
-<path d="M1080 140 1190 90 1300 190 1410 235 1510 310 1600 260"/>
+
+<rect width="1600" height="420" fill="url(#background)"/>
+<circle cx="280" cy="40" r="420" fill="url(#blueGlow)"/>
+<circle cx="1330" cy="210" r="430" fill="url(#cyanGlow)"/>
+<g stroke="#28496C" stroke-opacity=".2" stroke-width="1">
+  <path d="M0 70H1600M0 140H1600M0 210H1600M0 280H1600M0 350H1600"/>
+  <path d="M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420M700 0V420M800 0V420M900 0V420M1000 0V420M1100 0V420M1200 0V420M1300 0V420M1400 0V420M1500 0V420"/>
 </g>
-<g fill="#16bce8">
-<circle cx="100" cy="205" r="5"/><circle cx="210" cy="240" r="4"/><circle cx="320" cy="120" r="5"/><circle cx="430" cy="160" r="4"/><circle cx="540" cy="55" r="5"/><circle cx="660" cy="110" r="4"/>
-<circle cx="1080" cy="140" r="4"/><circle cx="1190" cy="90" r="5"/><circle cx="1300" cy="190" r="5"/><circle cx="1410" cy="70" r="5"/><circle cx="1510" cy="105" r="5"/><circle cx="1510" cy="310" r="4"/>
+
+<!-- Left-side identity -->
+<rect x="86" y="78" width="5" height="238" rx="2.5" fill="url(#accent)"/>
+<text x="122" y="119" fill="#70D9F1" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">COMPUTER SCIENCE • AI ENGINEERING</text>
+<text x="118" y="190" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing=".2">HRUSHIKESH PARIDA</text>
+<text x="122" y="239" fill="#B9D0E8" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="500">Aspiring Data Scientist  <tspan fill="#3DD5E8">|</tspan>  AI/ML Developer</text>
+<text x="122" y="286" fill="#8FA9C5" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.1">BUILDING INTELLIGENT SOLUTIONS FROM DATA</text>
+
+<!-- Skill chips -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1">
+  <rect x="122" y="329" width="105" height="34" rx="17" fill="#112C4A" stroke="#2B79B8"/>
+  <text x="174.5" y="351" fill="#A8E8FF" text-anchor="middle">PYTHON</text>
+  <rect x="239" y="329" width="82" height="34" rx="17" fill="#112C4A" stroke="#2B79B8"/>
+  <text x="280" y="351" fill="#A8E8FF" text-anchor="middle">ML</text>
+  <rect x="333" y="329" width="82" height="34" rx="17" fill="#112C4A" stroke="#2B79B8"/>
+  <text x="374" y="351" fill="#A8E8FF" text-anchor="middle">LLMs</text>
+  <rect x="427" y="329" width="128" height="34" rx="17" fill="#112C4A" stroke="#2B79B8"/>
+  <text x="491" y="351" fill="#A8E8FF" text-anchor="middle">ANALYTICS</text>
 </g>
-<g fill="none" stroke="#153d65" stroke-opacity=".45"><path d="M0 60H1600M0 140H1600M0 220H1600M0 300H1600M0 380H1600"/><path d="M160 0V420M320 0V420M480 0V420M640 0V420M800 0V420M960 0V420M1120 0V420M1280 0V420M1440 0V420"/></g>
-<rect x="1" y="1" width="1598" height="418" fill="none" stroke="#17456b" stroke-opacity=".55"/>
+
+<!-- Neural network / brain-inspired circuit illustration -->
+<g transform="translate(1035 208)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="0" cy="0" rx="210" ry="156" stroke="#2B6FA6" stroke-opacity=".25" stroke-dasharray="4 10"/>
+  <ellipse cx="0" cy="0" rx="166" ry="119" stroke="#36CDE4" stroke-opacity=".18" stroke-dasharray="3 9"/>
+  <g stroke="url(#accent)" stroke-width="2.2" opacity=".82">
+    <path d="M-160 -55L-95 -90L-25 -55L35 -110L105 -72L158 -20"/>
+    <path d="M-176 20L-104 -8L-35 30L25 -10L93 25L166 55"/>
+    <path d="M-135 88L-72 52L-8 102L57 62L122 100"/>
+    <path d="M-95 -90L-104 -8L-72 52"/>
+    <path d="M-25 -55L-35 30L-8 102"/>
+    <path d="M35 -110L25 -10L57 62"/>
+    <path d="M105 -72L93 25L122 100"/>
+    <path d="M158 -20L166 55"/>
+    <path d="M-160 -55L-176 20L-135 88"/>
+  </g>
+  <g fill="#39D5E8" stroke="#B6F5FF" stroke-width="1.2" filter="url(#softGlow)">
+    <circle cx="-160" cy="-55" r="6"/><circle cx="-95" cy="-90" r="7"/><circle cx="-25" cy="-55" r="6"/>
+    <circle cx="35" cy="-110" r="7"/><circle cx="105" cy="-72" r="6"/><circle cx="158" cy="-20" r="7"/>
+    <circle cx="-176" cy="20" r="6"/><circle cx="-104" cy="-8" r="7"/><circle cx="-35" cy="30" r="6"/>
+    <circle cx="25" cy="-10" r="7"/><circle cx="93" cy="25" r="6"/><circle cx="166" cy="55" r="7"/>
+    <circle cx="-135" cy="88" r="6"/><circle cx="-72" cy="52" r="7"/><circle cx="-8" cy="102" r="6"/>
+    <circle cx="57" cy="62" r="7"/><circle cx="122" cy="100" r="6"/>
+  </g>
+  <circle cx="0" cy="0" r="35" fill="#0C2D4C" stroke="#40D9EC" stroke-width="2.5"/>
+  <circle cx="0" cy="0" r="25" fill="#123E60" stroke="#2C8BC2" stroke-width="1"/>
+  <text x="0" y="8" fill="#E7FBFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" stroke="none">AI</text>
+</g>
+
+<!-- Floating data panels -->
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="1270" y="53" width="236" height="102" rx="12" fill="url(#panel)" stroke="#28618A" stroke-opacity=".8"/>
+  <text x="1292" y="80" fill="#79CDEB" font-size="12" font-weight="700" letter-spacing="2">MODEL INSIGHTS</text>
+  <path d="M1293 127L1320 111L1344 118L1370 94L1395 105L1422 88L1450 97L1482 72" fill="none" stroke="#38D6E8" stroke-width="2.5"/>
+  <g fill="#5CE0ED"><circle cx="1320" cy="111" r="3"/><circle cx="1370" cy="94" r="3"/><circle cx="1422" cy="88" r="3"/><circle cx="1482" cy="72" r="3"/></g>
+
+  <rect x="1280" y="276" width="226" height="91" rx="12" fill="url(#panel)" stroke="#28618A" stroke-opacity=".8"/>
+  <text x="1301" y="302" fill="#79CDEB" font-size="12" font-weight="700" letter-spacing="2">DATA → INSIGHTS</text>
+  <g fill="#267FC0">
+    <rect x="1303" y="333" width="16" height="18" rx="3"/>
+    <rect x="1328" y="321" width="16" height="30" rx="3"/>
+    <rect x="1353" y="312" width="16" height="39" rx="3"/>
+    <rect x="1378" y="326" width="16" height="25" rx="3"/>
+  </g>
+  <path d="M1415 346L1440 326L1460 333L1482 311" fill="none" stroke="#42D6E8" stroke-width="2.5"/>
+  <path d="M1473 311H1482V320" fill="none" stroke="#42D6E8" stroke-width="2.5"/>
+</g>
+
+<!-- Small technical labels -->
+<g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#7FA6C9">
+  <text x="790" y="94">GENERATIVE AI</text>
+  <text x="820" y="348">PREDICTIVE MODELLING</text>
+  <text x="1450" y="210" text-anchor="middle">AGENTIC AI</text>
+</g>
+<g fill="#4BCFE6">
+  <circle cx="760" cy="90" r="3"/><circle cx="790" cy="344" r="3"/><circle cx="1510" cy="205" r="3"/>
+</g>
+
+<rect x="1" y="1" width="1598" height="418" rx="10" fill="none" stroke="#28547A" stroke-opacity=".7"/>
 </svg>
